@@ -4,10 +4,6 @@
  * Popis:	Generátor cílového kódu IFJcode26
  *
  * Autor:	Erik Boháč (xbohace00)
- * AI: ChatGPT GPT-6.2 (původní návrh generátoru a úprava chyb).
- * Původní prompt: "Well, someone else is implementic semantic analysis so let's ignore it for now and create the final code generation"
- * Prompt: "Also make it so it does not fail inside but return error code 99 to the caller"
- * Kontext: "However it looks like this now" (dodaná verze codegen.c).
  */
 
 #include "codegen.h"
